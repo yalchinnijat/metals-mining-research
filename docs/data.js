@@ -1,5 +1,5 @@
 window.SITE_DATA = {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "callDate": "2024-11-21",
  "companies": {
   "AG": {
@@ -62,7 +62,7 @@ window.SITE_DATA = {
    "Ticker": "FNLPF",
    "Name": "Fresnillo PLC",
    "PriceAtCall": 7.96,
-   "PriceNow": 29.32,
+   "PriceNow": 29.98,
    "AsOf": "2026-12-24"
   },
   {
@@ -118,7 +118,7 @@ window.SITE_DATA = {
    "Ticker": "SI=F",
    "Name": "Silver (spot proxy)",
    "PriceAtCall": 30.91,
-   "PriceNow": 42.75,
+   "PriceNow": 42.42,
    "AsOf": "2026-12-24"
   }
  ],
@@ -287,8 +287,8 @@ window.SITE_DATA = {
   },
   {
    "Ticker": "FNLPF",
-   "Price": 29.32,
-   "MktCap_M": 21605.720064,
+   "Price": 29.98,
+   "MktCap_M": 22092.068864,
    "BookValuePS": 6.95,
    "EV_M": 20861.722624,
    "TrailEBITDA_M": 4027.734016,
