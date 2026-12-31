@@ -1,5 +1,5 @@
 window.SITE_DATA = {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "callDate": "2024-11-21",
  "companies": {
   "AG": {
@@ -48,78 +48,78 @@ window.SITE_DATA = {
    "Ticker": "AG",
    "Name": "First Majestic Silver",
    "PriceAtCall": 6.41,
-   "PriceNow": 10.9,
-   "AsOf": "2026-12-29"
+   "PriceNow": 10.66,
+   "AsOf": "2026-12-30"
   },
   {
    "Ticker": "PAAS",
    "Name": "Pan American Silver",
    "PriceAtCall": 22.39,
-   "PriceNow": 32.69,
-   "AsOf": "2026-12-29"
+   "PriceNow": 31.88,
+   "AsOf": "2026-12-30"
   },
   {
    "Ticker": "FNLPF",
    "Name": "Fresnillo PLC",
    "PriceAtCall": 7.96,
-   "PriceNow": 29.03,
-   "AsOf": "2026-12-29"
+   "PriceNow": 29.49,
+   "AsOf": "2026-12-30"
   },
   {
    "Ticker": "HL",
    "Name": "Hecla Mining",
    "PriceAtCall": 5.67,
-   "PriceNow": 11.31,
-   "AsOf": "2026-12-29"
+   "PriceNow": 11.03,
+   "AsOf": "2026-12-30"
   },
   {
    "Ticker": "CDE",
    "Name": "Coeur Mining",
    "PriceAtCall": 6.61,
-   "PriceNow": 11.63,
-   "AsOf": "2026-12-29"
+   "PriceNow": 11.2,
+   "AsOf": "2026-12-30"
   },
   {
    "Ticker": "EXK",
    "Name": "Endeavour Silver",
    "PriceAtCall": 4.5,
-   "PriceNow": 8.13,
-   "AsOf": "2026-12-29"
+   "PriceNow": 7.91,
+   "AsOf": "2026-12-30"
   },
   {
    "Ticker": "FSM",
    "Name": "Fortuna Mining",
    "PriceAtCall": 5.0,
-   "PriceNow": 8.04,
-   "AsOf": "2026-12-29"
+   "PriceNow": 7.85,
+   "AsOf": "2026-12-30"
   },
   {
    "Ticker": "SVM",
    "Name": "Silvercorp Metals",
    "PriceAtCall": 3.34,
-   "PriceNow": 6.62,
-   "AsOf": "2026-12-29"
+   "PriceNow": 6.46,
+   "AsOf": "2026-12-30"
   },
   {
    "Ticker": "AYA.TO",
    "Name": "Aya Gold & Silver",
    "PriceAtCall": 12.76,
-   "PriceNow": 30.84,
-   "AsOf": "2026-12-29"
+   "PriceNow": 29.95,
+   "AsOf": "2026-12-30"
   },
   {
    "Ticker": "ASM",
    "Name": "Avino Silver & Gold",
    "PriceAtCall": 1.14,
-   "PriceNow": 3.8,
-   "AsOf": "2026-12-29"
+   "PriceNow": 3.73,
+   "AsOf": "2026-12-30"
   },
   {
    "Ticker": "SI=F",
    "Name": "Silver (spot proxy)",
    "PriceAtCall": 30.91,
-   "PriceNow": 41.35,
-   "AsOf": "2026-12-29"
+   "PriceNow": 40.66,
+   "AsOf": "2026-12-30"
   }
  ],
  "latestRatios": {
@@ -269,93 +269,93 @@ window.SITE_DATA = {
  "valuation": [
   {
    "Ticker": "AG",
-   "Price": null,
-   "MktCap_M": null,
-   "BookValuePS": null,
-   "EV_M": null,
-   "TrailEBITDA_M": null,
-   "Shares_M": null
+   "Price": 10.66,
+   "MktCap_M": 5249.071104,
+   "BookValuePS": 6.183,
+   "EV_M": 4744.82944,
+   "TrailEBITDA_M": 1019.265024,
+   "Shares_M": 492.408147
   },
   {
    "Ticker": "PAAS",
-   "Price": null,
-   "MktCap_M": null,
-   "BookValuePS": null,
-   "EV_M": null,
-   "TrailEBITDA_M": null,
-   "Shares_M": null
+   "Price": 31.88,
+   "MktCap_M": 13144.832,
+   "BookValuePS": 17.945,
+   "EV_M": 12291.825664,
+   "TrailEBITDA_M": 2215.000064,
+   "Shares_M": 412.322216
   },
   {
    "Ticker": "FNLPF",
-   "Price": null,
-   "MktCap_M": null,
-   "BookValuePS": null,
-   "EV_M": null,
-   "TrailEBITDA_M": null,
-   "Shares_M": null
+   "Price": 29.03,
+   "MktCap_M": 21392.021504,
+   "BookValuePS": 6.95,
+   "EV_M": 20504.328192,
+   "TrailEBITDA_M": 4027.734016,
+   "Shares_M": 736.893589
   },
   {
    "Ticker": "HL",
-   "Price": null,
-   "MktCap_M": null,
-   "BookValuePS": null,
-   "EV_M": null,
-   "TrailEBITDA_M": null,
-   "Shares_M": null
+   "Price": 11.03,
+   "MktCap_M": 7409.703936,
+   "BookValuePS": 4.199,
+   "EV_M": 6662.288896,
+   "TrailEBITDA_M": 1019.116992,
+   "Shares_M": 671.777326
   },
   {
    "Ticker": "CDE",
-   "Price": null,
-   "MktCap_M": null,
-   "BookValuePS": null,
-   "EV_M": null,
-   "TrailEBITDA_M": null,
-   "Shares_M": null
+   "Price": 11.2,
+   "MktCap_M": 11445.318656,
+   "BookValuePS": 10.187,
+   "EV_M": 10981.90336,
+   "TrailEBITDA_M": 1799.406976,
+   "Shares_M": 1021.903475
   },
   {
    "Ticker": "EXK",
-   "Price": null,
-   "MktCap_M": null,
-   "BookValuePS": null,
-   "EV_M": null,
-   "TrailEBITDA_M": null,
-   "Shares_M": null
+   "Price": 7.91,
+   "MktCap_M": 2343.157504,
+   "BookValuePS": 2.498,
+   "EV_M": 2301.057536,
+   "TrailEBITDA_M": 335.1,
+   "Shares_M": 296.227259
   },
   {
    "Ticker": "FSM",
-   "Price": null,
-   "MktCap_M": null,
-   "BookValuePS": null,
-   "EV_M": null,
-   "TrailEBITDA_M": null,
-   "Shares_M": null
+   "Price": 7.85,
+   "MktCap_M": 2323.26528,
+   "BookValuePS": 6.126,
+   "EV_M": 2165.619456,
+   "TrailEBITDA_M": 751.291008,
+   "Shares_M": 295.957387
   },
   {
    "Ticker": "SVM",
-   "Price": null,
-   "MktCap_M": null,
-   "BookValuePS": null,
-   "EV_M": null,
-   "TrailEBITDA_M": null,
-   "Shares_M": null
+   "Price": 6.46,
+   "MktCap_M": 1431.457024,
+   "BookValuePS": 4.525,
+   "EV_M": 1365.816064,
+   "TrailEBITDA_M": 297.710016,
+   "Shares_M": 221.587771
   },
   {
    "Ticker": "AYA.TO",
-   "Price": null,
-   "MktCap_M": null,
-   "BookValuePS": null,
-   "EV_M": null,
-   "TrailEBITDA_M": null,
-   "Shares_M": null
+   "Price": 29.95,
+   "MktCap_M": 4318.651392,
+   "BookValuePS": 5.071059,
+   "EV_M": 4219.307776,
+   "TrailEBITDA_M": 255.147008,
+   "Shares_M": 144.195352
   },
   {
    "Ticker": "ASM",
-   "Price": null,
-   "MktCap_M": null,
-   "BookValuePS": null,
-   "EV_M": null,
-   "TrailEBITDA_M": null,
-   "Shares_M": null
+   "Price": 3.73,
+   "MktCap_M": 632.677184,
+   "BookValuePS": 1.699,
+   "EV_M": 501.067968,
+   "TrailEBITDA_M": 62.646,
+   "Shares_M": 169.618539
   }
  ],
  "aisc": {
